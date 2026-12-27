@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="art/butterfly-dark.svg">
-  <img src="art/butterfly-light.svg" width="100%" alt="A pink butterfly, drawn in pixels, flying across the page">
+  <img src="art/butterfly-light.svg" width="100%" alt="A pink butterfly flying past misty hills, a low moon and white blossoms, drawn in pixels">
 </picture>
 
 I'm Alok, a site reliability engineer in Kochi, Kerala. I keep production running on AWS with Terraform and Kubernetes, and build apps and AI projects on the side.

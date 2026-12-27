@@ -1,5 +1,6 @@
 // A butterfly in 3D, filmed one still at a time and rebuilt as coloured, dithered pixels.
 import * as THREE from 'three';
+import './meadow.js';
 
 const CELLS = 104, OVER = 5, FRAMES = 75, BEAT = 5;     // sprite size in cells, samples per cell, frames in one wing sequence, its seconds
 const TURN = Math.PI * 2;
@@ -92,7 +93,7 @@ window.film = (theme, list) => {
     for (let y = 0; y < CELLS; y++) {
       let row = '';
       for (let x = 0; x < CELLS; x++) {
-        const k = (y * CELLS + x) * 4, a = d[k + 3] / 255; let ch = '.';
+        const k = (y * CELLS + x) * 4, a = d[k + 3] / 255; let ch = a > .45 ? 'o' : '.';              // o: inside the outline but unlit
         if (a > .3) {
           const L = (.3 * d[k] + .59 * d[k + 1] + .11 * d[k + 2]) / 255;
           const ink = theme === 'dark' ? .27 + 1.12 * L : 1.12 - .72 * L;      // on white, shade is what needs the ink
@@ -109,4 +110,5 @@ window.film = (theme, list) => {
     return rows;
   });
 };
-window.meta = {CELLS, FRAMES, BEAT, PALETTE};
+const BACKING = {dark: '#1d0c1b', light: '#fff4fa'};     // so the hills don't show through the wings
+window.meta = {CELLS, FRAMES, BEAT, PALETTE, BACKING};
