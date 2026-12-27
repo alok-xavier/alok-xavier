@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="art/f1-dark.svg">
-  <img src="art/f1-light.svg" width="100%" alt="A Formula 1 car at speed, drawn in text characters, with the camera circling it">
+  <source media="(prefers-color-scheme: dark)" srcset="art/butterfly-dark.svg">
+  <img src="art/butterfly-light.svg" width="100%" alt="A pink butterfly, drawn in pixels, flying across the page">
 </picture>
 
 I'm Alok, a site reliability engineer in Kochi, Kerala. I keep production running on AWS with Terraform and Kubernetes, and build apps and AI projects on the side.
