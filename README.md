@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="art/hills-dark.svg">
-  <img src="art/hills-light.svg" width="100%" alt="Misty hills, drawn in text characters">
+  <source media="(prefers-color-scheme: dark)" srcset="art/f1-dark.svg">
+  <img src="art/f1-light.svg" width="100%" alt="A Formula 1 car at speed, drawn in text characters, with the camera circling it">
 </picture>
 
 I'm Alok, a site reliability engineer in Kochi, Kerala. I keep production running on AWS with Terraform and Kubernetes, and build apps and AI projects on the side.
